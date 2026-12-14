@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Time-series deep learning and conformal prediction for improved sepsis diagnosis in primarily Non-ICU hospitalized patients"
+authors:
+  - family-names: Dalal
+    given-names: Shaunak
+  - family-names: Khaleghi Ardabili
+    given-names: Ahad
+  - family-names: Bonavia
+    given-names: Anthony S.
+preferred-citation:
+  type: article
+  title: "Time-series deep learning and conformal prediction for improved sepsis diagnosis in primarily Non-ICU hospitalized patients"
+  authors:
+    - family-names: Dalal
+      given-names: Shaunak
+    - family-names: Khaleghi Ardabili
+      given-names: Ahad
+    - family-names: Bonavia
+      given-names: Anthony S.
+  journal: "Computers in Biology and Medicine"
+  volume: 193
+  start: 110497
+  year: 2025
+  doi: "10.1016/j.compbiomed.2025.110497"

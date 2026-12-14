@@ -1,0 +1,16 @@
+# Versions used in the original analysis were not recorded.
+# The code targets TensorFlow 2.x with Keras 2-style APIs (keras.backend, .h5 models).
+tensorflow>=2.10,<2.16
+numpy
+pandas
+scikit-learn
+scipy
+statsmodels
+matplotlib
+seaborn
+tqdm
+shap
+
+# Only needed for notebooks that query BigQuery
+google-cloud-bigquery
+db-dtypes
